@@ -2,9 +2,28 @@
   "isMock": false,
   "source": "youtube-rss",
   "channelId": "UCVO2L239oEsKETwBHEpZ2jQ",
-  "lastSyncedAt": "2026-11-26T22:55:11.845Z",
-  "total": 22,
+  "lastSyncedAt": "2026-11-29T11:47:58.509Z",
+  "total": 23,
   "videos": [
+    {
+      "id": "TTCYGIJ7HcA",
+      "slug": "ayah-kenapa-es-krim-mencair-sains-anak-TTCYGIJ7HcA",
+      "title": "Ayah, Kenapa Es Krim Mencair? | Sains Anak | Ayah Bercerita #019",
+      "description": "🍨 Nak, kenapa es krim yang baru keluar dari freezer lama-lama mencair?\n\nPadahal tidak dipanaskan di atas kompor!\n\nTernyata, ada perpindahan kalor dari lingkungan yang lebih hangat menuju es krim yang lebih dingin.\n\nDi dalam es krim pun ada kristal es, gelembung udara, dan lemak yang membuat teksturnya berbeda dari es batu biasa.\n\nYuk, cari tahu bersama Ayah!\n\n🌐 ayahbercerita.id\n\n#AyahBercerita #SainsAnak #EsKrimMencair #BelajarDariSekitar",
+      "publishedAt": "2026-11-29T11:20:47.000Z",
+      "durationSeconds": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/TTCYGIJ7HcA/hqdefault.jpg",
+      "youtubeUrl": "https://www.youtube.com/shorts/TTCYGIJ7HcA",
+      "isShort": true,
+      "audience": "child",
+      "topics": [
+        "sains"
+      ],
+      "playlistIds": [],
+      "embeddable": true,
+      "status": "public",
+      "editorial": null
+    },
     {
       "id": "iWiUUTyjb4M",
       "slug": "ayah-kenapa-langit-biru-tanpa-awan-iWiUUTyjb4M",
