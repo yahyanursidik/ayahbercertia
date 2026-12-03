@@ -2,9 +2,28 @@
   "isMock": false,
   "source": "youtube-rss",
   "channelId": "UCVO2L239oEsKETwBHEpZ2jQ",
-  "lastSyncedAt": "2026-12-01T20:50:58.777Z",
-  "total": 24,
+  "lastSyncedAt": "2026-12-03T18:44:55.512Z",
+  "total": 25,
   "videos": [
+    {
+      "id": "mJ_B2GT861c",
+      "slug": "bagaimana-suara-bisa-terdengar-sains-anak-getaran-dan-bunyi-mJ_B2GT861c",
+      "title": "Bagaimana Suara Bisa Terdengar? | Sains Anak: Getaran dan Bunyi — Ayah Bercerita",
+      "description": "Dalam episode ini, Ayah mengajak kita belajar mengenai getaran, gelombang bunyi, perambatan melalui medium, amplitudo, frekuensi, dan proses pendengaran melalui animasi sains yang menarik.\n\nYuk, mengenal dan mempelajari ciptaan Allah melalui pengalaman sehari-hari.\n\nhttps://ayahbercerita.id\n\n#AyahBercerita #SainsAnak #GetaranDanBunyi",
+      "publishedAt": "2026-12-03T16:41:08.000Z",
+      "durationSeconds": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/mJ_B2GT861c/hqdefault.jpg",
+      "youtubeUrl": "https://www.youtube.com/shorts/mJ_B2GT861c",
+      "isShort": true,
+      "audience": "child",
+      "topics": [
+        "sains"
+      ],
+      "playlistIds": [],
+      "embeddable": true,
+      "status": "public",
+      "editorial": null
+    },
     {
       "id": "wzwA56LgItk",
       "slug": "nak-yuk-mengenal-nabi-muhammad-wzwA56LgItk",
