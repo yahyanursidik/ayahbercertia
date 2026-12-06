@@ -2,9 +2,26 @@
   "isMock": false,
   "source": "youtube-rss",
   "channelId": "UCVO2L239oEsKETwBHEpZ2jQ",
-  "lastSyncedAt": "2026-12-03T18:44:55.512Z",
-  "total": 25,
+  "lastSyncedAt": "2026-12-06T08:44:10.561Z",
+  "total": 26,
   "videos": [
+    {
+      "id": "cKj2r5g_C7o",
+      "slug": "teman-ketika-teman-berbuat-salah-cKj2r5g_C7o",
+      "title": "Teman Ketika Teman Berbuat Salah",
+      "description": "",
+      "publishedAt": "2026-12-06T08:15:48.000Z",
+      "durationSeconds": null,
+      "thumbnailUrl": "https://i4.ytimg.com/vi/cKj2r5g_C7o/hqdefault.jpg",
+      "youtubeUrl": "https://www.youtube.com/shorts/cKj2r5g_C7o",
+      "isShort": true,
+      "audience": null,
+      "topics": [],
+      "playlistIds": [],
+      "embeddable": true,
+      "status": "public",
+      "editorial": null
+    },
     {
       "id": "mJ_B2GT861c",
       "slug": "bagaimana-suara-bisa-terdengar-sains-anak-getaran-dan-bunyi-mJ_B2GT861c",
