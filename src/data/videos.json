@@ -2,9 +2,47 @@
   "isMock": false,
   "source": "youtube-rss",
   "channelId": "UCVO2L239oEsKETwBHEpZ2jQ",
-  "lastSyncedAt": "2026-12-06T08:44:10.561Z",
-  "total": 26,
+  "lastSyncedAt": "2026-12-08T19:43:54.017Z",
+  "total": 28,
   "videos": [
+    {
+      "id": "aIpcIcamXu4",
+      "slug": "ayah-katanya-awan-itu-berat-bisa-500-ton-sains-anak-aIpcIcamXu4",
+      "title": "Ayah, Katanya Awan Itu Berat? Bisa 500 Ton?! | Sains Anak | Ayah Bercerita #021",
+      "description": "Nak, pernah memperhatikan awan putih yang terlihat begitu ringan di langit?\n\nTernyata, sebuah awan dapat mengandung ratusan ton air!\n\nDalam satu contoh perhitungan, massa air di dalam awan kumulus dapat mencapai sekitar 500 ton.\n\nTapi, mengapa awan tidak langsung jatuh?\n\nYuk, kita mengenal tetesan air yang sangat kecil, gerakan udara, dan bagaimana hujan terbentuk.\n\nMasyaAllah, begitu banyak ilmu yang dapat kita pelajari dari ciptaan Allah.\n\n🌐 ayahbercerita.my.id\n\nBelajar, berkisah, dan bertumbuh bersama.\n\n#AyahBercerita #SainsAnak #Awan #ProsesTerjadinyaHujan #BelajarDariAlam",
+      "publishedAt": "2026-12-08T10:50:52.000Z",
+      "durationSeconds": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/aIpcIcamXu4/hqdefault.jpg",
+      "youtubeUrl": "https://www.youtube.com/shorts/aIpcIcamXu4",
+      "isShort": true,
+      "audience": "child",
+      "topics": [
+        "sains"
+      ],
+      "playlistIds": [],
+      "embeddable": true,
+      "status": "public",
+      "editorial": null
+    },
+    {
+      "id": "7DIS5viWhAQ",
+      "slug": "ayah-ke-mana-air-hujan-mengalir-7DIS5viWhAQ",
+      "title": "Ayah, Ke Mana Air Hujan Mengalir?",
+      "description": "Nak, pernah memperhatikan air hujan yang mengalir dari atap rumah?\n\nSetelah jatuh ke tanah, ke mana airnya pergi?\n\nTernyata, tidak semua air hujan langsung menuju sungai. Sebagian mengalir di permukaan, sebagian meresap ke tanah, dan sebagian kembali ke atmosfer.\n\nMasyaAllah, begitu banyak hal menarik yang bisa kita pelajari dari perjalanan air hujan.\n\nYuk, ikuti perjalanannya bersama Ayah!\n\n🌐 ayahbercerita.id\n\nBelajar, berkisah, dan bertumbuh bersama.\n\n#AyahBercerita #SainsAnak #SiklusAir #AirHujan #BelajarDariAlam",
+      "publishedAt": "2026-12-08T08:52:46.000Z",
+      "durationSeconds": null,
+      "thumbnailUrl": "https://i4.ytimg.com/vi/7DIS5viWhAQ/hqdefault.jpg",
+      "youtubeUrl": "https://www.youtube.com/shorts/7DIS5viWhAQ",
+      "isShort": true,
+      "audience": "child",
+      "topics": [
+        "sains"
+      ],
+      "playlistIds": [],
+      "embeddable": true,
+      "status": "public",
+      "editorial": null
+    },
     {
       "id": "cKj2r5g_C7o",
       "slug": "teman-ketika-teman-berbuat-salah-cKj2r5g_C7o",
