@@ -9,7 +9,7 @@ const isCurrent = (href: string) => (href === '/' ? currentPath === '/' : curren
 <div class="lg:hidden" data-mobile-menu>
   <button
     type="button"
-    class="grid size-11 place-items-center rounded-xl border border-line bg-surface text-deep"
+    class="grid size-11 place-items-center rounded-xl border border-line bg-surface text-navy"
     aria-expanded="false"
     aria-controls="menu-seluler"
     data-menu-toggle
@@ -24,7 +24,7 @@ const isCurrent = (href: string) => (href === '/' ? currentPath === '/' : curren
   <nav
     id="menu-seluler"
     aria-label="Navigasi seluler"
-    class="absolute inset-x-0 top-full hidden border-b border-line bg-surface shadow-[0_14px_24px_rgb(24_62_53/0.08)]"
+    class="absolute inset-x-0 top-full hidden border-b border-line bg-surface shadow-[0_14px_24px_rgb(11_45_77/0.1)]"
     data-menu-panel
   >
     <ul class="flex flex-col px-4 py-3 sm:px-6">
@@ -33,14 +33,14 @@ const isCurrent = (href: string) => (href === '/' ? currentPath === '/' : curren
           <a
             href={item.href}
             aria-current={isCurrent(item.href) ? 'page' : undefined}
-            class="flex min-h-12 items-center rounded-lg px-3 text-base font-semibold text-ink hover:bg-sage-soft aria-[current=page]:text-forest"
+            class="flex min-h-12 items-center rounded-lg px-3 text-base font-semibold text-ink hover:bg-sky-soft aria-[current=page]:text-ocean"
           >
             {item.label}
           </a>
         </li>
       ))}
       <li class="mt-2 border-t border-line pt-3 sm:hidden">
-        <a href={site.youtubeUrl ?? '/#youtube'} class="btn btn-primary w-full">
+        <a href={site.youtubeUrl ?? '/#youtube'} class="btn btn-youtube w-full">
           Kunjungi channel YouTube
         </a>
       </li>

@@ -5,7 +5,7 @@ import YouTubeIcon from './YouTubeIcon.astro';
 
 <section id="youtube" class="section" aria-labelledby="youtube-title">
   <div class="container-site">
-    <div class="flex flex-col gap-6 rounded-[1.25rem] border border-[#e8dcc2] bg-cream p-6 sm:p-10 md:flex-row md:items-center md:justify-between">
+    <div class="flex flex-col gap-6 rounded-[1.25rem] border border-[#f5e2a0] bg-sun-soft p-6 sm:p-10 md:flex-row md:items-center md:justify-between">
       <div class="max-w-xl">
         <h2 id="youtube-title" class="section-title">Tonton episode baru di YouTube</h2>
         <p class="section-lede">
@@ -14,13 +14,13 @@ import YouTubeIcon from './YouTubeIcon.astro';
         </p>
       </div>
       {site.youtubeUrl ? (
-        <a href={site.youtubeUrl} target="_blank" rel="noopener" class="btn btn-primary shrink-0 px-6">
+        <a href={site.youtubeUrl} target="_blank" rel="noopener" class="btn btn-youtube shrink-0 px-6">
           <YouTubeIcon />
           Subscribe di YouTube
           <span class="sr-only">(membuka tab baru)</span>
         </a>
       ) : (
-        <p class="shrink-0 rounded-xl border border-dashed border-[#c9b98f] px-5 py-3 text-sm font-semibold text-amber-ink">
+        <p class="shrink-0 rounded-xl border border-dashed border-[#d9be5c] px-5 py-3 text-sm font-semibold text-sun-ink">
           Channel resmi sedang disiapkan
         </p>
       )}

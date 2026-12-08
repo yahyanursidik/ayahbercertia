@@ -16,7 +16,7 @@ const { id, title, lede, link } = Astro.props;
     <slot />
   </div>
   {link && (
-    <a href={link.href} class="inline-flex min-h-11 shrink-0 items-center gap-1.5 font-bold text-forest hover:underline">
+    <a href={link.href} class="inline-flex min-h-11 shrink-0 items-center gap-1.5 font-bold text-ocean hover:underline">
       {link.label}
       <svg viewBox="0 0 20 20" class="size-4" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" /></svg>
     </a>

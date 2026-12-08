@@ -67,19 +67,19 @@ const jsonLd =
     <div class="container-site">
       <nav aria-label="Breadcrumb" class="mb-6 text-sm text-muted">
         <ol class="flex flex-wrap items-center gap-1.5">
-          <li><a href="/" class="hover:text-forest hover:underline">Beranda</a></li>
+          <li><a href="/" class="hover:text-ocean hover:underline">Beranda</a></li>
           <li aria-hidden="true">/</li>
-          <li><a href={audienceLink.href} class="hover:text-forest hover:underline">{audienceLink.label}</a></li>
+          <li><a href={audienceLink.href} class="hover:text-ocean hover:underline">{audienceLink.label}</a></li>
           <li aria-hidden="true">/</li>
           <li aria-current="page" class="line-clamp-1 text-ink">{title}</li>
         </ol>
       </nav>
 
       {unavailable ? (
-        <div class="max-w-2xl rounded-[1.25rem] border border-dashed border-[#d8e0d7] bg-surface p-8 sm:p-10">
+        <div class="max-w-2xl rounded-[1.25rem] border border-dashed border-[#cfdde9] bg-surface p-8 sm:p-10">
           <p class="eyebrow text-muted">Video tidak tersedia</p>
           <h1 class="mt-3 text-3xl font-extrabold">{title}</h1>
-          <p class="mt-3 text-[#4f6058]">
+          <p class="mt-3 text-ink-soft">
             Video ini sudah tidak tersedia di YouTube. Silakan pilih cerita lain di bawah ini atau jelajahi seluruh katalog.
           </p>
           <a href="/video" class="btn btn-primary mt-6">Jelajahi video lain</a>
@@ -97,14 +97,14 @@ const jsonLd =
                   href={audiencePath[video.audience]}
                   class:list={[
                     'rounded-full px-3 py-1',
-                    video.audience === 'child' ? 'bg-sage-soft text-forest' : 'bg-slate-soft text-slate',
+                    video.audience === 'child' ? 'bg-sky-soft text-ocean' : 'bg-slate-soft text-slate',
                   ]}
                 >
                   {audienceLabel[video.audience]}
                 </a>
               )}
               {video.topics.map((t) => (
-                <a href={`/video?topic=${t}`} class="rounded-full border border-line bg-surface px-3 py-1 text-[#4a6056]">{topicLabel(t)}</a>
+                <a href={`/video?topic=${t}`} class="rounded-full border border-line bg-surface px-3 py-1 text-ink-soft">{topicLabel(t)}</a>
               ))}
               {editorial?.ageRange && <span class="rounded-full border border-line px-3 py-1 text-muted">Usia {editorial.ageRange}</span>}
             </div>
@@ -113,14 +113,14 @@ const jsonLd =
             <p class="mt-2 text-sm text-muted">{details.join(' · ')}</p>
 
             {isMockCatalog && (
-              <p class="mt-4 rounded-lg border border-[#f3e5c3] bg-[#fff9e9] px-3 py-2 text-sm text-[#7c6236]">
+              <p class="mt-4 rounded-lg border border-[#f5e3a3] bg-[#fff8db] px-3 py-2 text-sm text-[#6e5300]">
                 Halaman ini memakai data contoh untuk melihat tata letak, bukan metadata video YouTube asli.
               </p>
             )}
 
             <section class="mt-6" aria-labelledby="ringkasan">
               <h2 id="ringkasan" class="text-base font-extrabold">Ringkasan</h2>
-              <p class="mt-2 text-[17px] leading-relaxed whitespace-pre-line text-[#4f6058]">{description || 'Belum ada deskripsi.'}</p>
+              <p class="mt-2 text-[17px] leading-relaxed whitespace-pre-line text-ink-soft">{description || 'Belum ada deskripsi.'}</p>
             </section>
 
             {editorial && (
@@ -131,13 +131,13 @@ const jsonLd =
 
             <div class="mt-8 flex flex-wrap gap-3">
               {video.youtubeUrl ? (
-                <a href={video.youtubeUrl} target="_blank" rel="noopener" class="btn btn-primary">
+                <a href={video.youtubeUrl} target="_blank" rel="noopener" class="btn btn-youtube">
                   <YouTubeIcon class="size-[18px]" />
                   Tonton langsung di YouTube
                   <span class="sr-only">(membuka tab baru)</span>
                 </a>
               ) : (
-                <span class="btn cursor-not-allowed border border-dashed border-[#c9d6cc] text-muted">Tautan YouTube belum tersedia</span>
+                <span class="btn cursor-not-allowed border border-dashed border-[#c6d8e6] text-muted">Tautan YouTube belum tersedia</span>
               )}
               <a href={video.audience ? `/video?audience=${video.audience}` : '/video'} class="btn btn-secondary">Video lainnya</a>
             </div>
@@ -148,7 +148,7 @@ const jsonLd =
   </section>
 
   {related.length > 0 && (
-    <section class="section border-t border-line/70 bg-[#f8f8f3]" aria-labelledby="video-terkait">
+    <section class="section border-t border-line/70 bg-[#f4f9fc]" aria-labelledby="video-terkait">
       <div class="container-site">
         <SectionHeading id="video-terkait" title={unavailable ? 'Cerita lain untuk ditonton' : 'Video terkait'} link={{ href: '/video', label: 'Jelajahi semua' }} />
         <VideoGrid videos={related} columns={3} />

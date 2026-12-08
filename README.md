@@ -54,17 +54,24 @@ diambil dari akhiran itu. Slug URL dibuat sekali per video ID dan tidak berubah 
 `src/data/editorial/<ID-video>.json` dengan `"reviewed": true` (bentuknya lihat tipe `Editorial` di
 `src/lib/videos.ts`). Tanpa file itu, modul disembunyikan.
 
-## Logo
+## Logo & identitas visual
 
-Sumber logo ada di `brand/source/` (`logo-wordmark.webp`, `logo-mark.webp`, latar putih). Jalankan
-`npm run brand` setelah mengganti logo; script `scripts/build-brand-assets.mjs` membuat:
+Panduan identitas visual: `ayahbercerita-design/brand-guide.webp`. Sumber logo ada di `brand/source/`:
+`logo-horizontal.webp` (logo utama, latar transparan), `logo-mono.png` (versi satu warna, cadangan), dan
+`app-icon-reference.png` (acuan ikon aplikasi). Jalankan `npm run brand` setelah mengganti logo;
+script `scripts/build-brand-assets.mjs` membuat:
 
-- `src/assets/brand/logo-wordmark.png`: transparan, untuk header (dioptimasi otomatis ke WebP saat build)
-- `src/assets/brand/logo-wordmark-light.png`: navy → krem, untuk footer berlatar gelap
-- `src/assets/brand/logo-mark.png`: monogram "AB" transparan
+- `src/assets/brand/logo.png`: logo horizontal transparan untuk header (dioptimasi otomatis ke WebP saat build)
+- `src/assets/brand/logo-on-dark.png`: logo dengan bingkai stiker putih, untuk footer berlatar navy
+- `src/assets/brand/logo-mark.png`: kepala tokoh dengan bingkai stiker putih
 - `public/favicon.ico` (16/32/48), `favicon-32.png`, `apple-touch-icon.png`, `icon-192/512.png`,
-  `icon-maskable-512.png` (dipakai `site.webmanifest`)
+  `icon-maskable-512.png` (dipakai `site.webmanifest`): kepala tokoh di petak biru langit; ukuran ≥180 px
+  memakai lencana tombol putar merah
 - `public/og-default.png`: gambar share 1200×630 untuk halaman tanpa thumbnail video
+
+Palet (token Tailwind di `src/styles/global.css`): navy `#0B2D4D` (teks/heading), kuning `#FFC700`
+(aksen, tombol utama), biru langit `#2DB7E5` (latar/ilustrasi), merah `#FF4D4D` (ikon putar, tombol
+YouTube). Font: **Baloo 2** untuk heading (membulat seperti huruf logo) dan **Nunito** untuk teks.
 
 ## Struktur
 

@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import { navItems, site } from '../data/site';
-import logo from '../assets/brand/logo-wordmark.png';
+import logo from '../assets/brand/logo.png';
 import MobileMenu from './MobileMenu.astro';
 import YouTubeIcon from './YouTubeIcon.astro';
 
@@ -13,7 +13,7 @@ const youtubeHref = site.youtubeUrl ?? '/#youtube';
 <header class="sticky top-0 z-40 border-b border-line/80 bg-paper/90 backdrop-blur-md">
   <div class="container-site flex h-16 items-center justify-between gap-6 md:h-[72px]">
     <a href="/" class="flex shrink-0 items-center rounded-md" aria-label={`${site.name} — Beranda`}>
-      <Image src={logo} alt="" width={116} densities={[1, 2]} loading="eager" fetchpriority="high" class="h-auto w-[88px] md:w-[116px]" />
+      <Image src={logo} alt="" width={140} densities={[1, 2]} loading="eager" fetchpriority="high" class="h-auto w-[112px] md:w-[140px]" />
     </a>
 
     <nav aria-label="Navigasi utama" class="hidden lg:block">
@@ -23,7 +23,7 @@ const youtubeHref = site.youtubeUrl ?? '/#youtube';
             <a
               href={item.href}
               aria-current={isCurrent(item.href) ? 'page' : undefined}
-              class="inline-flex min-h-11 items-center text-sm font-semibold text-[#4d6059] transition-colors hover:text-forest aria-[current=page]:text-forest aria-[current=page]:shadow-[0_2px_0_var(--color-forest)]"
+              class="inline-flex min-h-11 items-center text-sm font-semibold text-ink-soft transition-colors hover:text-ocean aria-[current=page]:text-navy aria-[current=page]:shadow-[0_3px_0_var(--color-sun)]"
             >
               {item.label}
             </a>
@@ -35,7 +35,7 @@ const youtubeHref = site.youtubeUrl ?? '/#youtube';
     <div class="flex items-center gap-2">
       <a
         href={youtubeHref}
-        class="btn btn-primary hidden sm:inline-flex"
+        class="btn btn-youtube hidden sm:inline-flex"
         {...(site.youtubeUrl ? { target: '_blank', rel: 'noopener' } : {})}
       >
         <YouTubeIcon class="size-[18px]" />
