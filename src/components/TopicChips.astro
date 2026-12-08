@@ -12,16 +12,18 @@ const icons: Record<string, string> = {
 };
 
 const childTopics = topics.filter((t) => t.audience === 'child');
+// Warna ikon bergiliran mengikuti palet: biru langit, kuning, merah.
+const tones = ['bg-sky-soft text-ocean', 'bg-sun-soft text-sun-ink', 'bg-[#ffe5e5] text-coral-ink'];
 ---
 
 <ul class="grid grid-cols-2 gap-3 min-[420px]:grid-cols-3 lg:grid-cols-6">
-  {childTopics.map((topic) => (
+  {childTopics.map((topic, i) => (
     <li>
       <a
         href={`/video?topic=${topic.slug}`}
-        class="flex h-full min-h-28 flex-col items-center justify-center gap-3 rounded-2xl border border-[#e2e9df] bg-surface px-3 py-5 text-center text-sm font-bold text-forest transition-colors hover:border-[#8fae9b] hover:bg-[#f7faf5]"
+        class="flex h-full min-h-28 flex-col items-center justify-center gap-3 rounded-2xl border border-[#dce6ee] bg-surface px-3 py-5 text-center text-sm font-extrabold text-navy transition-colors hover:border-[#7fcdeb] hover:bg-[#f2fafe]"
       >
-        <span class="grid size-11 place-items-center rounded-xl bg-sage-soft" aria-hidden="true">
+        <span class:list={['grid size-12 place-items-center rounded-2xl', tones[i % tones.length]]} aria-hidden="true">
           <svg viewBox="0 0 24 24" class="size-6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
             <path d={icons[topic.slug]} />
           </svg>

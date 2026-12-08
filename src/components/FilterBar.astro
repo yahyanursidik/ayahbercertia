@@ -8,7 +8,7 @@ const audiences = [
 ];
 
 const chip =
-  'inline-flex min-h-11 cursor-pointer items-center rounded-full border border-[#d5e2d7] bg-surface px-4 text-sm font-bold text-[#4a6056] transition-colors hover:border-[#8fae9b] peer-checked:border-forest peer-checked:bg-forest peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-amber';
+  'inline-flex min-h-11 cursor-pointer items-center rounded-full border border-[#d3e0ea] bg-surface px-4 text-sm font-bold text-ink-soft transition-colors hover:border-[#7fcdeb] peer-checked:border-navy peer-checked:bg-navy peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ocean';
 ---
 
 <form role="search" aria-label="Cari dan saring video" class="grid gap-5" data-filter-form action="/video" method="get">
@@ -23,14 +23,14 @@ const chip =
         name="q"
         placeholder="Cari cerita atau topik…"
         autocomplete="off"
-        class="min-h-12 w-full rounded-xl border border-[#cfded2] bg-surface py-3 pr-4 pl-12 text-base outline-none placeholder:text-[#7d8a85] focus-visible:border-forest focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-amber"
+        class="min-h-12 w-full rounded-xl border border-[#c6d8e6] bg-surface py-3 pr-4 pl-12 text-base outline-none placeholder:text-[#7a8898] focus-visible:border-ocean focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-ocean"
       />
     </label>
     <label class="flex items-center gap-2 text-sm font-semibold text-muted sm:ml-auto">
       Urutkan
       <select
         name="sort"
-        class="min-h-11 rounded-xl border border-[#cfded2] bg-surface px-3 text-sm font-bold text-ink"
+        class="min-h-11 rounded-xl border border-[#c6d8e6] bg-surface px-3 text-sm font-bold text-ink"
       >
         <option value="">Terbaru</option>
         <option value="oldest">Terlama</option>

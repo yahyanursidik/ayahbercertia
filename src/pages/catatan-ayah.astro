@@ -25,8 +25,8 @@ const habits = [
     lede="Refleksi singkat tentang kehadiran, komunikasi, emosi, dan pendidikan keluarga — praktis untuk dicoba, bukan ceramah panjang."
   >
     <div class="mt-7 flex flex-wrap gap-3">
-      <a href="#catatan-terbaru" class="btn btn-primary bg-slate hover:bg-[#364a5a]">Lihat catatan terbaru</a>
-      <a href="/video?audience=father" class="btn btn-secondary border-[#a9b8c4] text-slate hover:bg-white/60">Cari di semua video</a>
+      <a href="#catatan-terbaru" class="btn bg-slate text-white hover:bg-navy">Lihat catatan terbaru</a>
+      <a href="/video?audience=father" class="btn btn-secondary border-[#a3b6cb] text-slate hover:bg-white/60">Cari di semua video</a>
     </div>
   </PageHeader>
 
@@ -50,19 +50,19 @@ const habits = [
     <div class="container-site grid gap-10 lg:grid-cols-[1fr_1.2fr] lg:items-start">
       <div>
         <SectionHeading id="satu-langkah" title="Satu video, satu langkah kecil" lede="Cara sederhana memakai Catatan Ayah dalam keseharian." />
-        <p class="rounded-xl border border-[#dde5eb] bg-surface p-4 text-sm text-muted">
+        <p class="rounded-xl border border-[#d9e3ee] bg-surface p-4 text-sm text-muted">
           Catatan Ayah adalah bahan refleksi, bukan layanan konseling atau diagnosis. Jika Ayah khawatir tentang perkembangan
           atau kesehatan anak, bicarakan dengan tenaga profesional.
         </p>
       </div>
       <ol class="grid gap-3">
         {habits.map((h, i) => (
-          <li class="flex gap-4 rounded-2xl border border-[#dde5eb] bg-surface p-5 sm:p-6">
+          <li class="flex gap-4 rounded-2xl border border-[#d9e3ee] bg-surface p-5 sm:p-6">
             <span class="grid size-10 shrink-0 place-items-center rounded-full bg-slate-soft text-sm font-extrabold text-slate" aria-hidden="true">
               {String(i + 1).padStart(2, '0')}
             </span>
             <div>
-              <p class="text-lg font-bold text-deep">{h.title}</p>
+              <p class="text-lg font-bold text-navy">{h.title}</p>
               <p class="mt-1 text-muted">{h.body}</p>
             </div>
           </li>

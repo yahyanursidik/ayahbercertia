@@ -11,7 +11,7 @@ const { audience, videos } = Astro.props;
 const items = topics
   .filter((t) => t.audience === audience)
   .map((t) => ({ ...t, count: videos.filter((v) => v.topics.includes(t.slug)).length }));
-const accent = audience === 'child' ? 'hover:border-[#8fae9b] text-forest' : 'hover:border-[#9fb2c1] text-slate';
+const accent = audience === 'child' ? 'hover:border-[#7fcdeb] text-ocean' : 'hover:border-[#9db0c6] text-slate';
 ---
 
 <ul class="flex flex-wrap gap-2">

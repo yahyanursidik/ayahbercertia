@@ -4,18 +4,21 @@
 Mood: hangat, tenang, natural, pedagogis, tidak ramai, anti AI-slop. Jangan gunakan ilustrasi manusia/hewan, ornamen bulan-bintang/kaligrafi, efek glow, gradient berlebihan, atau objek tidak terkait konteks. Visual dibuat dari benda nyata, sains, lingkungan rumah, dan bentuk editorial minimal.
 
 ## 2. Design tokens
+Mengikuti Panduan Identitas Visual (`brand-guide.webp`). Nilai lengkap ada di `src/styles/global.css`.
+
 | Token | Value | Kegunaan |
 |---|---|---|
-| `--forest` | `#28594E` | brand, heading, primary CTA |
-| `--sage` | `#83A998` | aksen anak / surface |
-| `--cream` | `#F5F0E5` | dasar hangat |
-| `--amber` | `#D7A05A` | pemantik dan highlight minimal |
-| `--slate` | `#475E70` | aksen Catatan Ayah |
-| `--ink` | `#21352F` | teks utama |
-| `--surface` | `#FFFFFF` | kartu |
-| `--muted` | `#64716D` | keterangan |
+| `--navy` | `#0B2D4D` | heading, teks utama, latar gelap (footer) |
+| `--sun` | `#FFC700` | aksen, sorotan, tombol utama (teks navy) |
+| `--sky` | `#2DB7E5` | latar, ilustrasi, aksen anak |
+| `--coral` | `#FF4D4D` | ikon putar, aksi YouTube (`--coral-ink` `#D42F2F` untuk latar tombol bertulisan putih) |
+| `--ocean` | `#0A6E99` | biru langit versi teks/tautan (lolos AA) |
+| `--slate` | `#34506E` | aksen Catatan Ayah |
+| `--ink` | `#1E3A5C` | teks isi |
+| `--muted` | `#52637A` | keterangan |
+| `--paper` | `#FFFDF7` | dasar halaman |
 
-Tipografi: `Plus Jakarta Sans` atau `Nunito Sans` heading; `Inter` atau `Plus Jakarta Sans` body. Font fallback sistem boleh digunakan. Body 16–18px, line-height 1.55–1.7; hero 32–60px; heading section 24–36px. Border radius 12–20px. Shadow sangat halus; sebagian besar kartu cukup border. Container max 1200px. Grid spacing 8px base.
+Tipografi: `Baloo 2` untuk heading (membulat, selaras dengan huruf logo); `Nunito` untuk body. Font fallback sistem boleh digunakan. Body 16–18px, line-height 1.55–1.7; hero 32–60px; heading section 24–40px. Border radius 12–20px, tombol berbentuk pil. Shadow sangat halus; sebagian besar kartu cukup border. Container max 1200px. Grid spacing 8px base.
 
 ## 3. Struktur beranda
 1. **Header sticky:** logo dan nama, menu, YouTube subscribe CTA; hamburger pada mobile.

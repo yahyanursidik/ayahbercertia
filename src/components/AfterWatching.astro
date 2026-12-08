@@ -8,13 +8,13 @@ const steps = [
 
 <ol class="grid gap-3">
   {steps.map((step, i) => (
-    <li class="flex gap-4 rounded-2xl border border-[#e2e9df] bg-surface p-5 sm:p-6">
-      <span class="grid size-10 shrink-0 place-items-center rounded-full bg-cream text-sm font-extrabold text-amber-ink" aria-hidden="true">
+    <li class="flex gap-4 rounded-2xl border border-[#dce6ee] bg-surface p-5 sm:p-6">
+      <span class="grid size-10 shrink-0 place-items-center rounded-full bg-sun-soft text-sm font-extrabold text-sun-ink" aria-hidden="true">
         {String(i + 1).padStart(2, '0')}
       </span>
       <div>
-        <p class="text-xs font-extrabold tracking-[0.12em] text-amber-ink uppercase">{step.label}</p>
-        <p class="mt-1 text-lg font-bold text-deep">{step.title}</p>
+        <p class="text-xs font-extrabold tracking-[0.12em] text-sun-ink uppercase">{step.label}</p>
+        <p class="mt-1 text-lg font-bold text-navy">{step.title}</p>
         <p class="mt-1 text-muted">{step.body}</p>
       </div>
     </li>
