@@ -2,9 +2,28 @@
   "isMock": false,
   "source": "youtube-rss",
   "channelId": "UCVO2L239oEsKETwBHEpZ2jQ",
-  "lastSyncedAt": "2026-12-13T01:29:42.904Z",
-  "total": 29,
+  "lastSyncedAt": "2026-12-13T14:58:06.098Z",
+  "total": 30,
   "videos": [
+    {
+      "id": "p9_xtDjrhLU",
+      "slug": "ayah-kenapa-langit-subuh-berubah-warna-p9_xtDjrhLU",
+      "title": "Ayah, Kenapa Langit Subuh Berubah Warna?",
+      "description": "Kenapa warna langit saat subuh hingga pagi berubah-ubah?\n\nKadang tampak biru tua, lalu lembut, lalu hangat di ufuk, lalu makin biru terang.\n\nTernyata, semua itu berkaitan dengan cahaya Matahari dan atmosfer Bumi.\n\nYuk, belajar sains sambil mengagumi ciptaan Allah bersama Ayah Bercerita.\n\n#AyahBercerita #SainsAnak #LangitSubuh #BelajarBersamaAyah",
+      "publishedAt": "2026-12-13T14:27:52.000Z",
+      "durationSeconds": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/p9_xtDjrhLU/hqdefault.jpg",
+      "youtubeUrl": "https://www.youtube.com/shorts/p9_xtDjrhLU",
+      "isShort": true,
+      "audience": "child",
+      "topics": [
+        "sains"
+      ],
+      "playlistIds": [],
+      "embeddable": true,
+      "status": "public",
+      "editorial": null
+    },
     {
       "id": "m3_GqiHYyk4",
       "slug": "nak-apa-itu-tauhid-m3_GqiHYyk4",
