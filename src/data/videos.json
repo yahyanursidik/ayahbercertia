@@ -2,9 +2,28 @@
   "isMock": false,
   "source": "youtube-rss",
   "channelId": "UCVO2L239oEsKETwBHEpZ2jQ",
-  "lastSyncedAt": "2026-12-13T14:58:06.098Z",
-  "total": 30,
+  "lastSyncedAt": "2026-12-18T14:56:38.496Z",
+  "total": 31,
   "videos": [
+    {
+      "id": "0naQk9zwwwA",
+      "slug": "ayah-kabut-itu-berasal-dari-mana-0naQk9zwwwA",
+      "title": "Ayah, Kabut Itu Berasal dari Mana?",
+      "description": "Ayah, kok gunungnya tertutup awan?\n\nTernyata kabut bukan asap, melainkan kumpulan tetesan air sangat kecil yang melayang di udara dekat permukaan bumi.\n\nYuk, mengenal fenomena alam bersama anak dan bersyukur atas keteraturan ciptaan Allah.\n\n🌿 ayahbercerita.id\n\n#AyahBercerita #SainsAnak #BelajarDariAlam",
+      "publishedAt": "2026-12-18T10:02:28.000Z",
+      "durationSeconds": null,
+      "thumbnailUrl": "https://i1.ytimg.com/vi/0naQk9zwwwA/hqdefault.jpg",
+      "youtubeUrl": "https://www.youtube.com/shorts/0naQk9zwwwA",
+      "isShort": true,
+      "audience": "child",
+      "topics": [
+        "sains"
+      ],
+      "playlistIds": [],
+      "embeddable": true,
+      "status": "public",
+      "editorial": null
+    },
     {
       "id": "p9_xtDjrhLU",
       "slug": "ayah-kenapa-langit-subuh-berubah-warna-p9_xtDjrhLU",
