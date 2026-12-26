@@ -2,9 +2,26 @@
   "isMock": false,
   "source": "youtube-rss",
   "channelId": "UCVO2L239oEsKETwBHEpZ2jQ",
-  "lastSyncedAt": "2026-12-20T17:11:40.748Z",
-  "total": 32,
+  "lastSyncedAt": "2026-12-26T15:38:27.398Z",
+  "total": 33,
   "videos": [
+    {
+      "id": "qAlWfNe5k6c",
+      "slug": "kenapa-bayangan-berpindah-padahal-bendanya-diam-qAlWfNe5k6c",
+      "title": "Kenapa Bayangan Berpindah Padahal Bendanya Diam?",
+      "description": "Kenapa bayangan bisa berpindah, padahal bendanya diam? ☀️\nYuk, bersama Ayah kita cari tahu hubungan antara cahaya, bayangan, dan perputaran Bumi melalui percobaan sederhana.\nMasyaallah, dari sebuah bayangan saja kita bisa belajar mengagumi ciptaan Allah.\n🌐 ayahbercerita.my.id\n#AyahBercerita #SainsUntukAnak #Bayangan #RotasiBumi #SainsIslami",
+      "publishedAt": "2026-12-26T15:13:49.000Z",
+      "durationSeconds": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/qAlWfNe5k6c/hqdefault.jpg",
+      "youtubeUrl": "https://www.youtube.com/shorts/qAlWfNe5k6c",
+      "isShort": true,
+      "audience": null,
+      "topics": [],
+      "playlistIds": [],
+      "embeddable": true,
+      "status": "public",
+      "editorial": null
+    },
     {
       "id": "k2lbkiYxKms",
       "slug": "siapa-yang-menurunkan-hujan-k2lbkiYxKms",
