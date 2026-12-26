@@ -2,9 +2,26 @@
   "isMock": false,
   "source": "youtube-rss",
   "channelId": "UCVO2L239oEsKETwBHEpZ2jQ",
-  "lastSyncedAt": "2026-12-26T15:38:27.398Z",
-  "total": 33,
+  "lastSyncedAt": "2026-12-26T20:03:31.967Z",
+  "total": 34,
   "videos": [
+    {
+      "id": "qN5qKjeGyDw",
+      "slug": "mengapa-daun-berguguran-qN5qKjeGyDw",
+      "title": "Mengapa Daun Berguguran?",
+      "description": "Dua daun tertiup angin, kok cuma satu yang jatuh? 🍃\n\nYuk, intip pangkal tangkai daun dan cari tahu bagaimana pohon jati menghemat air saat kemarau.\n\n#AyahBercerita #SainsUntukAnak #DaunGugur",
+      "publishedAt": "2026-12-26T16:46:35.000Z",
+      "durationSeconds": null,
+      "thumbnailUrl": "https://i2.ytimg.com/vi/qN5qKjeGyDw/hqdefault.jpg",
+      "youtubeUrl": "https://www.youtube.com/shorts/qN5qKjeGyDw",
+      "isShort": true,
+      "audience": null,
+      "topics": [],
+      "playlistIds": [],
+      "embeddable": true,
+      "status": "public",
+      "editorial": null
+    },
     {
       "id": "qAlWfNe5k6c",
       "slug": "kenapa-bayangan-berpindah-padahal-bendanya-diam-qAlWfNe5k6c",
